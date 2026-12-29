@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Duong Xo Viet Nghe Tinh (Binh Thanh): hinh dang va khoang cach lay tu OpenStreetMap -->
+<!-- A = Phan Van Han, B = Nguyen Van Lac, C = Hang Xanh (Dien Bien Phu), D = Bach Dang; W, E = dau/cuoi tuyen -->
+<nodes>
+    <node id="W" x="0.00" y="0.00"/>
+    <node id="A" x="66.84" y="88.48" type="traffic_light"/>
+    <node id="B" x="339.63" y="386.45" type="traffic_light"/>
+    <node id="C" x="492.51" y="1055.06" type="traffic_light"/>
+    <node id="D" x="498.69" y="1203.65" type="traffic_light"/>
+    <node id="E" x="503.58" y="1404.05"/>
+    <node id="A1" x="243.43" y="-5.41"/>
+    <node id="A2" x="-102.77" y="194.46"/>
+    <node id="B1" x="284.50" y="194.20"/>
+    <node id="C1" x="292.78" y="1044.59"/>
+    <node id="C2" x="692.51" y="1055.06"/>
+    <node id="D1" x="299.45" y="1221.08"/>
+</nodes>

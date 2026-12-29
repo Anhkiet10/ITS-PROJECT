@@ -1,0 +1,9 @@
+<viewsettings>
+    <scheme name="lan_song_xanh">
+        <background backgroundColor="233,236,230" showGrid="0"/>
+        <edges laneShowBorders="0" showLinkDecals="0"/>
+        <vehicles vehicleQuality="3" vehicleMode="0" vehicle_minSize="0" showBlinker="0"/>
+        <polys polyType_show="1" polyType_size="45" polyType_color="255,255,255" polyType_constantSize="0"/>
+    </scheme>
+    <delay value="80"/>
+</viewsettings>

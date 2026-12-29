@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <input>
+        <net-file value="xvnt.net.xml"/>
+        <route-files value="xe_tam.rou.xml"/>
+        <additional-files value="den_B_song_xanh_1_chieu.add.xml,duong_ke.add.xml"/>
+    </input>
+    <time><begin value="0"/><end value="3900"/></time>
+    <output><tripinfo-output value="ketqua_B_song_xanh_1_chieu.xml"/></output>
+    <gui_only><delay value="80"/></gui_only>
+    <report><no-step-log value="true"/></report>
+</configuration>

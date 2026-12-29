@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Kich ban kb4_gan_qua_tai: len Bach Dang 1400 xe/h, ve Phan Van Han 1250 xe/h (xe con quy doi) -->
+<routes>
+    <vType id="oto_AD" length="4.5" width="1.8" maxSpeed="11.11" accel="2.6" decel="4.5" sigma="0.5" color="white" imgFile="xe_cam.png"/>
+    <vType id="oto_DA" length="4.5" width="1.8" maxSpeed="11.11" accel="2.6" decel="4.5" sigma="0.5" color="white" imgFile="xe_xanhduong.png"/>
+    <vType id="oto_ngang" length="4.5" width="1.8" maxSpeed="11.11" accel="2.6" decel="4.5" sigma="0.5" color="white" imgFile="xe_hong.png"/>
+    <flow id="di_AD" type="oto_AD" begin="0" end="3900" vehsPerHour="1400" from="WA" to="DE" departLane="best" departSpeed="max"/>
+    <flow id="ve_DA" type="oto_DA" begin="0" end="3900" vehsPerHour="1250" from="ED" to="AW" departLane="best" departSpeed="max"/>
+    <flow id="ngang_A1_0" type="oto_ngang" begin="0" end="3900" vehsPerHour="150" from="A1_in" to="A2_out" departLane="best" departSpeed="max"/>
+    <flow id="ngang_A2_1" type="oto_ngang" begin="0" end="3900" vehsPerHour="150" from="A2_in" to="A1_out" departLane="best" departSpeed="max"/>
+    <flow id="ngang_B1_2" type="oto_ngang" begin="0" end="3900" vehsPerHour="75" from="B1_in" to="DE" departLane="best" departSpeed="max"/>
+    <flow id="ngang_B1_3" type="oto_ngang" begin="0" end="3900" vehsPerHour="75" from="B1_in" to="AW" departLane="best" departSpeed="max"/>
+    <flow id="ngang_C1_4" type="oto_ngang" begin="0" end="3900" vehsPerHour="400" from="C1_in" to="C2_out" departLane="best" departSpeed="max"/>
+    <flow id="ngang_C2_5" type="oto_ngang" begin="0" end="3900" vehsPerHour="400" from="C2_in" to="C1_out" departLane="best" departSpeed="max"/>
+    <flow id="ngang_D1_6" type="oto_ngang" begin="0" end="3900" vehsPerHour="150" from="D1_in" to="DE" departLane="best" departSpeed="max"/>
+    <flow id="ngang_D1_7" type="oto_ngang" begin="0" end="3900" vehsPerHour="150" from="D1_in" to="AW" departLane="best" departSpeed="max"/>
+</routes>

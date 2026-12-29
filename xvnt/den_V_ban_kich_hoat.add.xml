@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Phuong an V: den ban kich hoat co phoi hop. Truc chinh giu chu ky 90 s va offset;
+     duong ngang co vong tu, xanh 10-19 s theo xe toi. Tao bang tao_den_V.py -->
+<additional>
+    <inductionLoop id="vt_A1_in_0" lane="A1_in_0" pos="163.6" period="300" file="ketqua_vong_tu_V.xml"/>
+    <inductionLoop id="vt_A2_in_0" lane="A2_in_0" pos="163.9" period="300" file="ketqua_vong_tu_V.xml"/>
+    <inductionLoop id="vt_B1_in_0" lane="B1_in_0" pos="148.7" period="300" file="ketqua_vong_tu_V.xml"/>
+    <inductionLoop id="vt_C1_in_0" lane="C1_in_0" pos="163.8" period="300" file="ketqua_vong_tu_V.xml"/>
+    <inductionLoop id="vt_C1_in_1" lane="C1_in_1" pos="163.8" period="300" file="ketqua_vong_tu_V.xml"/>
+    <inductionLoop id="vt_C2_in_0" lane="C2_in_0" pos="164.2" period="300" file="ketqua_vong_tu_V.xml"/>
+    <inductionLoop id="vt_C2_in_1" lane="C2_in_1" pos="164.2" period="300" file="ketqua_vong_tu_V.xml"/>
+    <inductionLoop id="vt_D1_in_0" lane="D1_in_0" pos="162.2" period="300" file="ketqua_vong_tu_V.xml"/>
+    <inductionLoop id="vt_D1_in_1" lane="D1_in_1" pos="162.2" period="300" file="ketqua_vong_tu_V.xml"/>
+    <tlLogic id="A" type="actuated" programID="V_ban_kich_hoat" offset="0">
+        <param key="coordinated" value="true"/>
+        <param key="cycleTime" value="50"/>
+        <param key="max-gap" value="3.0"/>
+        <param key="jam-threshold" value="30"/>
+        <param key="show-detectors" value="true"/>
+        <param key="BA_0" value="NO_DETECTOR"/>
+        <param key="BA_1" value="NO_DETECTOR"/>
+        <param key="WA_0" value="NO_DETECTOR"/>
+        <param key="WA_1" value="NO_DETECTOR"/>
+        <param key="A1_in_0" value="vt_A1_in_0"/>
+        <param key="A2_in_0" value="vt_A2_in_0"/>
+        <phase duration="25" minDur="10" maxDur="50" earliestEnd="25" latestEnd="33" state="GGGgrrrGGGgrrr" name="truc chinh xanh"/>
+        <phase duration="3" state="yyyyrrryyyyrrr"/>
+        <phase duration="10" minDur="10" maxDur="19" latestEnd="47" state="rrrrGGgrrrrGGg" name="duong ngang xanh (vong tu)"/>
+        <phase duration="3" state="rrrryyyrrrryyy"/>
+    </tlLogic>
+    <tlLogic id="B" type="actuated" programID="V_ban_kich_hoat" offset="36">
+        <param key="coordinated" value="true"/>
+        <param key="cycleTime" value="50"/>
+        <param key="max-gap" value="3.0"/>
+        <param key="jam-threshold" value="30"/>
+        <param key="show-detectors" value="true"/>
+        <param key="AB_0" value="NO_DETECTOR"/>
+        <param key="AB_1" value="NO_DETECTOR"/>
+        <param key="CB_0" value="NO_DETECTOR"/>
+        <param key="CB_1" value="NO_DETECTOR"/>
+        <param key="B1_in_0" value="vt_B1_in_0"/>
+        <phase duration="25" minDur="10" maxDur="50" earliestEnd="25" latestEnd="33" state="GGgrrGGG" name="truc chinh xanh"/>
+        <phase duration="3" state="yyyrryyy"/>
+        <phase duration="10" minDur="10" maxDur="19" latestEnd="47" state="rrrGGrrr" name="duong ngang xanh (vong tu)"/>
+        <phase duration="3" state="rrryyrrr"/>
+    </tlLogic>
+    <tlLogic id="C" type="actuated" programID="V_ban_kich_hoat" offset="11">
+        <param key="coordinated" value="true"/>
+        <param key="cycleTime" value="50"/>
+        <param key="max-gap" value="3.0"/>
+        <param key="jam-threshold" value="30"/>
+        <param key="show-detectors" value="true"/>
+        <param key="BC_0" value="NO_DETECTOR"/>
+        <param key="BC_1" value="NO_DETECTOR"/>
+        <param key="DC_0" value="NO_DETECTOR"/>
+        <param key="DC_1" value="NO_DETECTOR"/>
+        <param key="C1_in_0" value="vt_C1_in_0"/>
+        <param key="C1_in_1" value="vt_C1_in_1"/>
+        <param key="C2_in_0" value="vt_C2_in_0"/>
+        <param key="C2_in_1" value="vt_C2_in_1"/>
+        <phase duration="25" minDur="10" maxDur="50" earliestEnd="25" latestEnd="33" state="GGGgrrrrGGGgrrrr" name="truc chinh xanh"/>
+        <phase duration="3" state="yyyyrrrryyyyrrrr"/>
+        <phase duration="10" minDur="10" maxDur="19" latestEnd="47" state="rrrrGGGgrrrrGGGg" name="duong ngang xanh (vong tu)"/>
+        <phase duration="3" state="rrrryyyyrrrryyyy"/>
+    </tlLogic>
+    <tlLogic id="D" type="actuated" programID="V_ban_kich_hoat" offset="37">
+        <param key="coordinated" value="true"/>
+        <param key="cycleTime" value="50"/>
+        <param key="max-gap" value="3.0"/>
+        <param key="jam-threshold" value="30"/>
+        <param key="show-detectors" value="true"/>
+        <param key="CD_0" value="NO_DETECTOR"/>
+        <param key="CD_1" value="NO_DETECTOR"/>
+        <param key="ED_0" value="NO_DETECTOR"/>
+        <param key="ED_1" value="NO_DETECTOR"/>
+        <param key="D1_in_0" value="vt_D1_in_0"/>
+        <param key="D1_in_1" value="vt_D1_in_1"/>
+        <phase duration="25" minDur="10" maxDur="50" earliestEnd="25" latestEnd="33" state="GGgrrrGGG" name="truc chinh xanh"/>
+        <phase duration="3" state="yyyrrryyy"/>
+        <phase duration="10" minDur="10" maxDur="19" latestEnd="47" state="rrrGGGrrr" name="duong ngang xanh (vong tu)"/>
+        <phase duration="3" state="rrryyyrrr"/>
+    </tlLogic>
+</additional>

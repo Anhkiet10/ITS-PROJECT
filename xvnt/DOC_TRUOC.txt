@@ -1,0 +1,82 @@
+TUYẾN THẬT: XÔ VIẾT NGHỆ TĨNH (BÌNH THẠNH) - ĐOẠN PHAN VĂN HÂN -> BẠCH ĐẰNG
+==========================================================================
+
+CÁCH CHẠY (giống bản giả định)
+- Bấm đúp chay_A.bat hoặc chay_B.bat: có xe hình hộp, ô đếm ngược, vạch kẻ. Bấm Play.
+- Hoặc SUMO GUI > File > Open Simulation > chay_A_khong_phoi_hop.sumocfg / chay_B_song_xanh_1_chieu.sumocfg
+  (bản gọn, không có ô đếm ngược).
+
+4 NÚT ĐÈN (đi từ nam lên bắc)
+  A = Phan Văn Hân        (ngã tư)
+  B = Nguyễn Văn Lạc      (ngã ba, đường ngang một phía)
+  C = Hàng Xanh           (giao Điện Biên Phủ)
+  D = Bạch Đằng           (ngã ba, đường ngang một phía)
+  Khoảng cách theo tim đường: A-B ~404 m, B-C ~693 m, C-D ~150 m (tổng tuyến mô phỏng ~1,56 km)
+
+NGUỒN DỮ LIỆU VÀ ĐƠN GIẢN HÓA (ghi vào báo cáo)
+- Hình dạng tuyến, vị trí 4 nút, hướng các đường ngang: lấy từ OpenStreetMap (file map.osm, tải bằng overpass-turbo).
+- Đã đơn giản hóa: mỗi chiều Xô Viết Nghệ Tĩnh 2 làn; đường ngang dài 200 m mỗi nhánh;
+  Phan Văn Hân, Nguyễn Văn Lạc 1 làn/chiều; Điện Biên Phủ, Bạch Đằng 2 làn/chiều.
+- Bỏ cầu vượt Hàng Xanh (xe trên cầu không qua đèn); ngã tư Hàng Xanh dưới cầu gộp thành 1 nút giao.
+- Thời gian đèn là GIẢ ĐỊNH (chu kỳ 90 s, xanh 42 s + vàng 3 s mỗi pha), không phải đèn thật.
+- Dòng xe TẠM THỜI: 600 xe/h mỗi chiều trục chính; đường ngang 150 xe/h mỗi hướng.
+
+PHƯƠNG ÁN
+- A: không phối hợp (4 đèn offset = 0).
+- B: sóng xanh chiều A->D (đi lên Bạch Đằng), V = 40 km/h:
+     offset B = 36 s, C = 99 s, D = 112 s.
+
+CÁC FILE
+- xvnt.nod.xml, xvnt.edg.xml : nút và đoạn đường (tọa độ theo mét, lấy từ OSM)
+- xvnt.net.xml               : bản đồ SUMO
+- den_*.add.xml              : lịch đèn 2 phương án
+- xe_tam.rou.xml / xe_hinh.rou.xml : dòng xe (bản gọn / bản có hình xe)
+- duong_ke.add.xml, tao_vach_ke.py : vạch vàng và nét đứt
+- chay_mo_phong.py, hienthi.xml, xe_*.png : ô đếm ngược và hiển thị
+- so_do_tuyen.png            : sơ đồ tuyến để đưa vào báo cáo
+
+TẠO LẠI BẢN ĐỒ
+  netconvert -n xvnt.nod.xml -e xvnt.edg.xml -o xvnt.net.xml --no-turnarounds true --tls.default-type static
+  python tao_vach_ke.py
+
+=========================================================
+BƯỚC 2 + BƯỚC 5 (băng thông xanh và phương án C)
+- tinh_bang_thong.py   : tính băng thông xanh 2 chiều (chu kỳ 90 s, xanh có hiệu 45 s, V = 40 km/h)
+- toi_uu_offset_C.py   : tìm offset phương án C bằng cách chạy SUMO, chọn bộ có TỔNG thời gian chờ nhỏ nhất
+                         (thử lần lượt từng nút, bước 10 -> 5 -> 2 -> 1 s, xuất phát từ 5 điểm; mất ~2 phút)
+- ve_bieu_do.py        : vẽ bieu_do_khong_gian_thoi_gian.png
+- offset_C.json        : kết quả offset C:  A = 0, B = 44, C = 40, D = 51 (s)
+- ket_qua_3_phuong_an.csv / .json : bảng so sánh A, B, C (trung bình 3 lần chạy, dòng xe tạm)
+- Chạy phương án C: bấm đúp chay_C.bat, hoặc mở chay_C_toi_uu_hai_chieu.sumocfg
+
+=========================================================
+BƯỚC 4 + BƯỚC 6 (4 kịch bản lưu lượng)
+- Khả năng thông hành đo trong mô hình: lên ~1.510 xe/h, về ~1.370 xe/h.
+- tao_dong_xe.py       : tạo dòng xe 4 kịch bản -> xe_kb*.rou.xml (bản gọn) và xe_hinh_kb*.rou.xml (có hình xe)
+    KB1 thấp điểm 500/500, KB2 trung bình 800/800, KB3 cao điểm lệch chiều 1.150/650, KB4 gần quá tải 1.400/1.250
+    Đường ngang: Điện Biên Phủ 400, Bạch Đằng 300, Phan Văn Hân 150, Nguyễn Văn Lạc 150 (xe/h mỗi hướng)
+- toi_uu_offset_C.py xe_kbX.rou.xml : tìm offset C cho một kịch bản (kết quả 4 kịch bản: offset_C_4_kich_ban.json)
+- chay_kich_ban.py     : chạy 4 kịch bản x 3 phương án x 5 lần, bỏ 5 phút đầu -> ket_qua_4_kich_ban.csv / .json
+- ve_ket_qua.py        : vẽ bieu_do_ket_qua_4_kich_ban.png
+- kiem_tra_qua_tai_1700.json : kiểm tra phụ khi vượt khả năng (1.700 xe/h mỗi chiều)
+
+=========================================================
+ĐÈN KÍCH HOẠT (phương án S, V) VÀ KHÍ THẢI
+- Phương án S: den_S_kich_hoat_SUMO.add.xml - đèn kích hoạt có sẵn của SUMO (xanh 15-60 s, không phối hợp).
+- Phương án V: đèn bán kích hoạt có phối hợp dùng VÒNG TỪ (kiểu phổ biến trên trục chính ở Mỹ).
+    tao_den_V.py           : tạo den_V_ban_kich_hoat.add.xml (đọc phần giải thích ở đầu file)
+                             chu kỳ chung 50 s; trục chính luôn xanh giây 0-25 của chu kỳ (giữ làn sóng xanh);
+                             đường ngang có vòng từ cách vạch dừng 25 m, xanh 10-19 s theo xe tới,
+                             hết xe thì trả xanh cho trục chính.
+    toi_uu_offset_V.py     : tìm offset V bằng mô phỏng (python toi_uu_offset_V.py tat_ca -> offset_V_4_kich_ban.json)
+    kiem_tra_V.py          : kiểm tra trục chính có xanh đúng giây 1-24 mỗi chu kỳ ở cả 4 nút (kết quả: 100%)
+    so_sanh_co_dinh_chu_ky.py, thu_chu_ky_V.json : thử chu kỳ 50-90 s cho V và cho đèn cố định,
+                             để tách tác động của chu kỳ ngắn và của vòng từ.
+    SUMO GUI báo "actuated phase 0 has no controlling detector" là ĐÚNG: trục chính cố ý không có vòng từ.
+- Chạy thử S hoặc V có ô đếm ngược: bấm đúp chay_S.bat / chay_V.bat. Ô đếm ngược là số giây DỰ KIẾN vì thời gian xanh thay đổi.
+  Chạy V còn ghi số xe qua từng vòng từ (5 phút một lần) vào ketqua_vong_tu_V.xml.
+- chay_A.bat ... chay_C.bat, chay_S.bat, chay_V.bat chạy theo dòng xe của kịch bản (mặc định kb2; sửa kb2 thành kb1..kb4 trong file .bat).
+- danh_gia_tat_ca.py  : chạy 5 phương án (A, B, C, S, V) x 4 kịch bản + mức 1.700 xe/h, có CO2 và nhiên liệu
+                        -> ket_qua_5_phuong_an.json / .csv;  ve_ket_qua_5_phuong_an.py -> bieu_do_5_phuong_an.png
+                        (chạy riêng một phương án: python danh_gia_tat_ca.py V)
+  (chạy nhanh hơn nếu cài thêm: pip install libsumo)

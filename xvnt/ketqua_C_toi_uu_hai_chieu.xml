@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-12-29T21:37:45.737406+07:00 by Eclipse SUMO GUI 1.29.0
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="xvnt.net.xml"/>
+        <route-files value="xe_hinh_kb2_trung_binh.rou.xml"/>
+        <additional-files value="den_C_toi_uu_hai_chieu.add.xml,duong_ke.add.xml"/>
+    </input>
+
+    <output>
+        <tripinfo-output value="ketqua_C_toi_uu_hai_chieu.xml"/>
+    </output>
+
+    <time>
+        <begin value="0"/>
+        <end value="3900"/>
+    </time>
+
+    <report>
+        <no-step-log value="true"/>
+    </report>
+
+    <traci_server>
+        <remote-port value="55021"/>
+    </traci_server>
+
+    <gui_only>
+        <gui-settings-file value="hienthi.xml"/>
+        <start value="false"/>
+        <delay value="80"/>
+    </gui_only>
+
+</sumoConfiguration>

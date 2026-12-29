@@ -1,0 +1,26 @@
+{
+ "ghi_chu": "Thoi gian cho trung binh moi xe (s), ke ca cho vao duong; offset tim bang mo phong, chay lai 3 lan (hat giong 11-13). Tao bang toi_uu_offset_V.py va so_sanh_co_dinh_chu_ky.py ngay 30/12/2026.",
+ "V_ban_kich_hoat": {
+  "kb2_trung_binh": {
+   "50": 10.03,
+   "60": 11.3,
+   "70": 13.55,
+   "80": 15.96,
+   "90": 17.67
+  },
+  "kb4_gan_qua_tai": {
+   "50": 10.2,
+   "60": 10.85,
+   "70": 11.58
+  }
+ },
+ "den_co_dinh_offset_toi_uu": {
+  "kb2_trung_binh": {
+   "50": 11.6,
+   "90": 20.12
+  },
+  "kb4_gan_qua_tai": {
+   "50": 17.44
+  }
+ }
+}

@@ -1,0 +1,10 @@
+﻿Phuong an,Offset A/B/C/D (s),BW len (s),BW xuong (s),Chieu,Thoi gian di (s),So lan dung,Thoi gian cho (s),So xe
+A_khong_phoi_hop,0/0/0/0,8.7,8.6,Len Bach Dang (A->D),225,2.19,50.1,600
+A_khong_phoi_hop,0/0/0/0,8.7,8.6,Ve Phan Van Han (D->A),232,2.13,57.1,600
+A_khong_phoi_hop,0/0/0/0,8.7,8.6,Duong ngang,82,0.81,18.3,900
+B_song_xanh_1_chieu,0/36/99/112,44.4,0.0,Len Bach Dang (A->D),185,0.74,20.1,600
+B_song_xanh_1_chieu,0/36/99/112,44.4,0.0,Ve Phan Van Han (D->A),228,2.78,50.4,600
+B_song_xanh_1_chieu,0/36/99/112,44.4,0.0,Duong ngang,83,0.85,19.2,900
+C_toi_uu_hai_chieu,0/44/40/51,13.7,3.7,Len Bach Dang (A->D),190,1.45,19.0,600
+C_toi_uu_hai_chieu,0/44/40/51,13.7,3.7,Ve Phan Van Han (D->A),201,1.55,28.2,600
+C_toi_uu_hai_chieu,0/44/40/51,13.7,3.7,Duong ngang,81,0.80,16.6,900

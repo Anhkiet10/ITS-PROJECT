@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<edges>
+    <edge id="WA" from="W" to="A" name="Xô Viết Nghệ Tĩnh" numLanes="2" speed="11.11" shape="0.00,0.00 0.17,3.95 55.52,66.23 59.16,74.83 59.91,80.89 66.84,88.48"/>
+    <edge id="AW" from="A" to="W" name="Xô Viết Nghệ Tĩnh" numLanes="2" speed="11.11" shape="66.84,88.48 59.91,80.89 59.16,74.83 55.52,66.23 0.17,3.95 0.00,0.00"/>
+    <edge id="AB" from="A" to="B" name="Xô Viết Nghệ Tĩnh" numLanes="2" speed="11.11" shape="66.84,88.48 72.68,94.87 133.49,161.44 172.15,203.12 199.28,232.24 265.12,303.34 276.36,315.73 316.72,360.30 332.08,377.25 339.63,386.45"/>
+    <edge id="BA" from="B" to="A" name="Xô Viết Nghệ Tĩnh" numLanes="2" speed="11.11" shape="339.63,386.45 332.08,377.25 316.72,360.30 276.36,315.73 265.12,303.34 199.28,232.24 172.15,203.12 133.49,161.44 72.68,94.87 66.84,88.48"/>
+    <edge id="BC" from="B" to="C" name="Xô Viết Nghệ Tĩnh" numLanes="2" speed="11.11" shape="339.63,386.45 348.73,397.53 356.93,413.29 363.40,429.88 371.92,452.88 376.49,464.78 385.77,487.45 399.43,523.77 405.39,539.63 413.72,561.26 430.51,605.67 442.92,650.96 445.96,664.24 452.72,690.48 457.99,710.04 463.46,742.92 463.52,743.72 465.26,763.51 470.78,828.28 471.75,839.50 476.72,881.32 478.90,907.67 483.43,944.56 486.65,979.71 486.94,983.64 488.14,992.74 490.59,1009.60 491.01,1012.81 490.87,1028.14 492.51,1055.06"/>
+    <edge id="CB" from="C" to="B" name="Xô Viết Nghệ Tĩnh" numLanes="2" speed="11.11" shape="492.51,1055.06 490.87,1028.14 491.01,1012.81 490.59,1009.60 488.14,992.74 486.94,983.64 486.65,979.71 483.43,944.56 478.90,907.67 476.72,881.32 471.75,839.50 470.78,828.28 465.26,763.51 463.52,743.72 463.46,742.92 457.99,710.04 452.72,690.48 445.96,664.24 442.92,650.96 430.51,605.67 413.72,561.26 405.39,539.63 399.43,523.77 385.77,487.45 376.49,464.78 371.92,452.88 363.40,429.88 356.93,413.29 348.73,397.53 339.63,386.45"/>
+    <edge id="CD" from="C" to="D" name="Xô Viết Nghệ Tĩnh" numLanes="2" speed="11.11" shape="492.51,1055.06 493.48,1070.86 497.94,1095.65 496.65,1102.56 497.43,1125.06 497.83,1133.30 498.29,1168.81 502.33,1187.89 498.69,1203.65"/>
+    <edge id="DC" from="D" to="C" name="Xô Viết Nghệ Tĩnh" numLanes="2" speed="11.11" shape="498.69,1203.65 502.33,1187.89 498.29,1168.81 497.83,1133.30 497.43,1125.06 496.65,1102.56 497.94,1095.65 493.48,1070.86 492.51,1055.06"/>
+    <edge id="DE" from="D" to="E" name="Xô Viết Nghệ Tĩnh" numLanes="2" speed="11.11" shape="498.69,1203.65 495.37,1218.02 495.52,1221.17 500.01,1314.63 503.58,1404.05"/>
+    <edge id="ED" from="E" to="D" name="Xô Viết Nghệ Tĩnh" numLanes="2" speed="11.11" shape="503.58,1404.05 500.01,1314.63 495.52,1221.17 495.37,1218.02 498.69,1203.65"/>
+    <edge id="A1_in" from="A1" to="A" name="Phan Văn Hân" numLanes="1" speed="11.11"/>
+    <edge id="A1_out" from="A" to="A1" name="Phan Văn Hân" numLanes="1" speed="11.11"/>
+    <edge id="A2_in" from="A2" to="A" name="Phan Văn Hân" numLanes="1" speed="11.11"/>
+    <edge id="A2_out" from="A" to="A2" name="Phan Văn Hân" numLanes="1" speed="11.11"/>
+    <edge id="B1_in" from="B1" to="B" name="Nguyễn Văn Lạc" numLanes="1" speed="11.11"/>
+    <edge id="B1_out" from="B" to="B1" name="Nguyễn Văn Lạc" numLanes="1" speed="11.11"/>
+    <edge id="C1_in" from="C1" to="C" name="Điện Biên Phủ" numLanes="2" speed="11.11"/>
+    <edge id="C1_out" from="C" to="C1" name="Điện Biên Phủ" numLanes="2" speed="11.11"/>
+    <edge id="C2_in" from="C2" to="C" name="Điện Biên Phủ" numLanes="2" speed="11.11"/>
+    <edge id="C2_out" from="C" to="C2" name="Điện Biên Phủ" numLanes="2" speed="11.11"/>
+    <edge id="D1_in" from="D1" to="D" name="Bạch Đằng" numLanes="2" speed="11.11"/>
+    <edge id="D1_out" from="D" to="D1" name="Bạch Đằng" numLanes="2" speed="11.11"/>
+</edges>

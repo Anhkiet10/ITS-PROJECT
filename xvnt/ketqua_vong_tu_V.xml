@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-12-30T04:59:23.132120+07:00 by Eclipse SUMO GUI 1.29.0
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="xvnt.net.xml"/>
+        <route-files value="xe_hinh_kb4_gan_qua_tai.rou.xml"/>
+        <additional-files value="den_V_ban_kich_hoat.add.xml,duong_ke.add.xml"/>
+    </input>
+
+    <output>
+        <tripinfo-output value="ketqua_V_ban_kich_hoat.xml"/>
+    </output>
+
+    <time>
+        <begin value="0"/>
+        <end value="3900"/>
+    </time>
+
+    <report>
+        <no-step-log value="true"/>
+    </report>
+
+    <traci_server>
+        <remote-port value="58533"/>
+    </traci_server>
+
+    <gui_only>
+        <gui-settings-file value="hienthi.xml"/>
+        <start value="false"/>
+        <delay value="80"/>
+    </gui_only>
+
+</sumoConfiguration>-->
+
+<detector xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/det_e1_file.xsd">
+    <interval begin="0.00" end="233.00" id="vt_A1_in_0" nVehContrib="10" flow="154.51" occupancy="1.95" speed="9.95" harmonicMeanSpeed="9.90" length="4.50" nVehEntered="10"/>
+    <interval begin="0.00" end="233.00" id="vt_A2_in_0" nVehContrib="10" flow="154.51" occupancy="1.90" speed="10.18" harmonicMeanSpeed="10.17" length="4.50" nVehEntered="10"/>
+    <interval begin="0.00" end="233.00" id="vt_B1_in_0" nVehContrib="10" flow="154.51" occupancy="2.04" speed="9.53" harmonicMeanSpeed="9.45" length="4.50" nVehEntered="10"/>
+    <interval begin="0.00" end="233.00" id="vt_C1_in_0" nVehContrib="14" flow="216.31" occupancy="2.95" speed="9.47" harmonicMeanSpeed="9.17" length="4.50" nVehEntered="14"/>
+    <interval begin="0.00" end="233.00" id="vt_C1_in_1" nVehContrib="11" flow="169.96" occupancy="2.24" speed="9.69" harmonicMeanSpeed="9.47" length="4.50" nVehEntered="11"/>
+    <interval begin="0.00" end="233.00" id="vt_C2_in_0" nVehContrib="15" flow="231.76" occupancy="3.00" speed="9.78" harmonicMeanSpeed="9.65" length="4.50" nVehEntered="15"/>
+    <interval begin="0.00" end="233.00" id="vt_C2_in_1" nVehContrib="9" flow="139.06" occupancy="1.90" speed="9.32" harmonicMeanSpeed="9.13" length="4.50" nVehEntered="9"/>
+    <interval begin="0.00" end="233.00" id="vt_D1_in_0" nVehContrib="9" flow="139.06" occupancy="1.87" speed="9.31" harmonicMeanSpeed="9.29" length="4.50" nVehEntered="9"/>
+    <interval begin="0.00" end="233.00" id="vt_D1_in_1" nVehContrib="10" flow="154.51" occupancy="1.91" speed="10.14" harmonicMeanSpeed="10.10" length="4.50" nVehEntered="10"/>
+</detector>

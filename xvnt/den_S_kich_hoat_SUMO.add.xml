@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Phuong an S (doi chung): den kich hoat co san cua SUMO (type="actuated").
+     Moi den tu keo dai xanh khi con xe toi (dau do tu dong), xanh 15..60 s, khong phoi hop giua cac nut. -->
+<additional>
+        <tlLogic id="A" type="actuated" programID="S_kich_hoat_SUMO" offset="0">
+        <phase duration="30" minDur="15" maxDur="60" state="GGGgrrrGGGgrrr"/>  <!-- Xo Viet Nghe Tinh xanh -->
+        <phase duration="3"  state="yyyyrrryyyyrrr"/>  <!-- Xo Viet Nghe Tinh vang -->
+        <phase duration="30" minDur="15" maxDur="60" state="rrrrGGgrrrrGGg"/>  <!-- duong ngang xanh -->
+        <phase duration="3"  state="rrrryyyrrrryyy"/>  <!-- duong ngang vang -->
+    </tlLogic>
+        <tlLogic id="B" type="actuated" programID="S_kich_hoat_SUMO" offset="0">
+        <phase duration="30" minDur="15" maxDur="60" state="GGgrrGGG"/>  <!-- Xo Viet Nghe Tinh xanh -->
+        <phase duration="3"  state="yyyrryyy"/>  <!-- Xo Viet Nghe Tinh vang -->
+        <phase duration="30" minDur="15" maxDur="60" state="rrrGGrrr"/>  <!-- duong ngang xanh -->
+        <phase duration="3"  state="rrryyrrr"/>  <!-- duong ngang vang -->
+    </tlLogic>
+        <tlLogic id="C" type="actuated" programID="S_kich_hoat_SUMO" offset="0">
+        <phase duration="30" minDur="15" maxDur="60" state="GGGgrrrrGGGgrrrr"/>  <!-- Xo Viet Nghe Tinh xanh -->
+        <phase duration="3"  state="yyyyrrrryyyyrrrr"/>  <!-- Xo Viet Nghe Tinh vang -->
+        <phase duration="30" minDur="15" maxDur="60" state="rrrrGGGgrrrrGGGg"/>  <!-- duong ngang xanh -->
+        <phase duration="3"  state="rrrryyyyrrrryyyy"/>  <!-- duong ngang vang -->
+    </tlLogic>
+        <tlLogic id="D" type="actuated" programID="S_kich_hoat_SUMO" offset="0">
+        <phase duration="30" minDur="15" maxDur="60" state="GGgrrrGGG"/>  <!-- Xo Viet Nghe Tinh xanh -->
+        <phase duration="3"  state="yyyrrryyy"/>  <!-- Xo Viet Nghe Tinh vang -->
+        <phase duration="30" minDur="15" maxDur="60" state="rrrGGGrrr"/>  <!-- duong ngang xanh -->
+        <phase duration="3"  state="rrryyyrrr"/>  <!-- duong ngang vang -->
+    </tlLogic>
+</additional>
